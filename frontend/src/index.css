@@ -9,13 +9,21 @@
 html {
   scroll-behavior: smooth;
 }
-
 body {
-  font-family: Arial, sans-serif;
-  background: #f8fafc;
+  font-family: "Inter", sans-serif;
+  background: #080d1b;
+  color: #f8fafc;
   min-width: 320px;
 }
-
 button {
   cursor: pointer;
+}
+
+input,
+button {
+  font-family: inherit;
+}
+
+#root {
+  min-height: 100vh;
 }
